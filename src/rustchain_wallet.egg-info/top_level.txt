@@ -1,0 +1,1 @@
+rustchain_wallet

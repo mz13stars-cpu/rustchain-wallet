@@ -1,0 +1,21 @@
+[project]
+name = "rustchain-wallet"
+version = "0.1.0"
+description = "RustChain Wallet CLI — Command-line RTC management tool"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.8"
+dependencies = [
+    "httpx>=0.24.0",
+    "pynacl>=1.5.0",
+]
+
+[project.scripts]
+rustchain-wallet = "rustchain_wallet.cli:main"
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

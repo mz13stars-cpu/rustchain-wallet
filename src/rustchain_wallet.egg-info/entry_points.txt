@@ -1,0 +1,2 @@
+[console_scripts]
+rustchain-wallet = rustchain_wallet.cli:main
